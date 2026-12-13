@@ -6,12 +6,10 @@ plugins {
 }
 
 android {
-    // KITA KUNCI NAMESPACE-NYA DI SINI BIAR KODE KOTLIN-NYA AMAN
     namespace = "com.code3dev.gnet"
     compileSdk = 34
 
     defaultConfig {
-        // APPLICATION ID HARUS SAMA KAYAK NAMESPACE BIAR NGGAK ERROR
         applicationId = "com.code3dev.gnet"
         minSdk = 24
         targetSdk = 34
@@ -36,7 +34,8 @@ android {
         compose = true
     }
     composeOptions {
-        kotlinCompilerExtensionVersion = "1.5.8"
+        // GUE TURUNIN VERSINYA BIAR COCOK SAMA TEMPLATE
+        kotlinCompilerExtensionVersion = "1.4.8" 
     }
     packaging {
         resources {
@@ -49,7 +48,7 @@ dependencies {
     implementation("androidx.core:core-ktx:1.12.0")
     implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.7.0")
     implementation("androidx.activity:activity-compose:1.8.2")
-    implementation(platform("androidx.compose:compose-bom:2024.02.00"))
+    implementation(platform("androidx.compose:compose-bom:2023.03.00")) // BOM DISESUAIIN
     implementation("androidx.compose.ui:ui")
     implementation("androidx.compose.ui:ui-graphics")
     implementation("androidx.compose.ui:ui-tooling-preview")
