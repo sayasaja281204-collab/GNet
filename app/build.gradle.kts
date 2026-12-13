@@ -6,11 +6,13 @@ plugins {
 }
 
 android {
+    // KITA KUNCI NAMESPACE-NYA DI SINI BIAR KODE KOTLIN-NYA AMAN
     namespace = "com.code3dev.gnet"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.masverr.proxy"
+        // APPLICATION ID HARUS SAMA KAYAK NAMESPACE BIAR NGGAK ERROR
+        applicationId = "com.code3dev.gnet"
         minSdk = 24
         targetSdk = 34
         versionCode = 1
