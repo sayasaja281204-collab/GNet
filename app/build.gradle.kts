@@ -11,7 +11,7 @@ plugins {
 }
 
 android {
-    namespace = "com.pira.gnetp"
+    namespace = "com.masverr.proxy"
     compileSdk = 36
 
     defaultConfig {
