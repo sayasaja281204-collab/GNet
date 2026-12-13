@@ -13,4 +13,4 @@ dependencyResolutionManagement {
     }
 }
 rootProject.name = "MasVerrProxy"
-include ':app'
+include(":app")
